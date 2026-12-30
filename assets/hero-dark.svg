@@ -16,7 +16,7 @@
     <circle cx="590" cy="262" r="42" fill="#f5c542"/>
   </g>
   <!-- Copy -->
-  <text x="40" y="50" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#6e7b8b">BRASÍLIA, BR  ·  COMPUTER SCIENCE @ UCB  ·  OPEN TO INTERNSHIPS</text>
+  <text x="40" y="50" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="1.4" fill="#6e7b8b">BRASÍLIA, BR  ·  COMPUTER SCIENCE @ UCB  ·  OPEN TO JUNIOR BACK-END ROLES</text>
   <text x="40" y="98" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-1.0" fill="#e6edf3">Davi Steil<tspan fill="#f5c542">.</tspan></text>
   <text x="40" y="130" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#9aa6b5">Back-end Developer  —  <tspan fill="#e6edf3" font-weight="600">Python</tspan>, <tspan fill="#e6edf3" font-weight="600">FastAPI</tspan>, <tspan fill="#e6edf3" font-weight="600">SQL</tspan> &amp; <tspan fill="#e6edf3" font-weight="600">REST APIs</tspan></text>
   <text x="40" y="152" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6e7b8b">Web foundations in JavaScript, TypeScript &amp; React  ·  PT-BR (Native)  ·  EN (Cambridge B2)</text>
