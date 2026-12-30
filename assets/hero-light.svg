@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 212" width="920" height="212" role="img" aria-label="Davi Steil — Backend Developer (Python, FastAPI, SQL, REST APIs)">
+  <rect width="920" height="212" rx="16" fill="#f4f6fa" stroke="#d6dde6" stroke-width="1.5"/>
+  <!-- Azulejos sutis inspirados no DaviOS -->
+  <g opacity="0.55">
+    <path d="M760 0h80v80a80 80 0 0 1-80-80Z" fill="#e6edf9"/>
+    <path d="M840 0h80v80h-80a80 80 0 0 1 80-80Z" fill="#e8effd"/>
+    <path d="M840 80h80v80a80 80 0 0 1-80-80Z" fill="#e6edf9"/>
+    <path d="M760 132h80v80h-80a80 80 0 0 1 80-80Z" fill="#e6edf9"/>
+    <circle cx="880" cy="184" r="10" fill="#ffc62e" opacity="0.9"/>
+  </g>
+  <!-- Barra de destaque lateral -->
+  <rect x="0" y="34" width="5" height="144" rx="2.5" fill="#ffc62e"/>
+  <!-- Monograma DS. -->
+  <rect x="42" y="42" width="44" height="44" rx="10" fill="#1f4fd1"/>
+  <g transform="translate(47.5 56) scale(.052)">
+    <g fill="none" stroke="#ffffff" stroke-width="66">
+      <path d="M30 30H110A120 120 0 0 1 110 270H30Z"/>
+      <path d="M500 30H380A60 60 0 0 0 380 150H440A60 60 0 0 1 440 270H320"/>
+    </g>
+    <circle cx="590" cy="262" r="42" fill="#ffc62e"/>
+  </g>
+  <!-- Eyebrow -->
+  <text x="102" y="61" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="1.2" fill="#1a41ad">BRASÍLIA, BRAZIL  ·  OPEN TO INTERNSHIPS</text>
+  <text x="102" y="79" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#5a6678">Computer Science @ Universidade Católica de Brasília (UCB)</text>
+  <!-- Nome -->
+  <text x="42" y="132" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8" fill="#131820">Davi Steil</text>
+  <!-- Posicionamento -->
+  <text x="42" y="162" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#3b4656">Backend Developer  ·  <tspan fill="#1a41ad">Python</tspan>  ·  <tspan fill="#1a41ad">FastAPI</tspan>  ·  <tspan fill="#1a41ad">SQL</tspan>  ·  <tspan fill="#1a41ad">REST APIs</tspan></text>
+  <text x="42" y="186" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#5a6678">Building reliable APIs, database integrations, and AI-assisted web features with clean code &amp; tests.</text>
+</svg>
