@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 74" width="920" height="74" role="img" aria-label="About">
+  <rect x="0.5" y="0.5" width="919" height="73" rx="10" fill="#12171f" stroke="#262c36" stroke-width="1"/>
+  <line x1="20" y1="22" x2="20" y2="52" stroke="#6ea8fe" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="36" y="33" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#e6edf3">Computer Science student building <tspan font-weight="600">Python &amp; FastAPI</tspan> back-ends, relational data models and API integrations.</text>
+  <text x="36" y="52" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#6e7b8b">Focused on clean, testable code and clear technical communication.  Upper-intermediate English (Cambridge B2).</text>
+</svg>

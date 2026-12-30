@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 34" width="920" height="34" role="img" aria-label="Trajectory">
+  <text x="2" y="21" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.8" fill="#6b7280">02</text>
+  <text x="30" y="21" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.4" fill="#1f2328">TRAJECTORY</text>
+  <line x1="0" y1="31" x2="920" y2="31" stroke="#e5e7eb" stroke-width="1"/>
+</svg>
